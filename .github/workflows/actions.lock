@@ -12,6 +12,7 @@ workflows:
     '.github/workflows/tests.yml':
         - 'actions/checkout@v3.7.0'
         - 'actions/setup-node@v3.9.1'
+        - 'coverallsapp/github-action@master'
         - 'pnpm/action-setup@v6.1.1'
 dependencies:
     'actions/checkout@v3.7.0':
@@ -24,6 +25,11 @@ dependencies:
         commit: 'sha1-3235b876344d2a9aa001b8d1453c930bba69e610'
         owner_id: 44036562
         repo_id: 189476904
+    'coverallsapp/github-action@master':
+        ref: 'master'
+        commit: 'sha1-09b709cf6a16e30b0808ba050c7a6e8a5ef13f8d'
+        owner_id: 16691566
+        repo_id: 200696780
     'pnpm/action-setup@v6.1.1':
         ref: 'v6.1.1'
         commit: 'sha1-73e46992e05b19abd31f2f3c20e0e7370d762115'

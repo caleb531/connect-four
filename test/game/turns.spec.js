@@ -1,4 +1,4 @@
-import { test, expect } from '@playwright/test';
+import { test, expect } from '../fixtures.js';
 import sinon from 'sinon';
 import Game from '../../scripts/models/game.js';
 

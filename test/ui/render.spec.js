@@ -1,4 +1,4 @@
-import { test, expect } from '@playwright/test';
+import { test, expect } from '../fixtures.js';
 import { _before, _beforeEach, _afterEach } from './fixtures.js';
 
 test.describe('game UI', async () => {

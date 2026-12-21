@@ -18,5 +18,5 @@ dist/
 # Private environment variables for deployment
 .env
 
-# Generated test results (not used)
+# Generated test results (including the HTML test report)
 test-results

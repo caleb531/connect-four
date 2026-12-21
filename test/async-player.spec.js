@@ -1,4 +1,4 @@
-import { test, expect } from '@playwright/test';
+import { test, expect } from './fixtures.js';
 import AsyncPlayer from '../scripts/models/async-player.js';
 
 test.describe('async player', async () => {

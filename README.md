@@ -5,7 +5,7 @@ _Released under the MIT License_
 
 [![tests](https://github.com/caleb531/connect-four/actions/workflows/tests.yml/badge.svg)](https://github.com/caleb531/connect-four/actions/workflows/tests.yml)
 
-<!-- [![Coverage Status](https://coveralls.io/repos/github/caleb531/connect-four/badge.svg?branch=main)](https://coveralls.io/github/caleb531/connect-four?branch=main) -->
+[![Coverage Status](https://coveralls.io/repos/github/caleb531/connect-four/badge.svg?branch=main)](https://coveralls.io/github/caleb531/connect-four?branch=main)
 
 This is the slickest Connect Four app around, written using HTML5, JavaScript,
 and Mithril (a React-like framework). You can play on your phone or computer,
@@ -75,3 +75,37 @@ pnpm dev
 
 You will then be able to view the app at `http://localhost:8080`. Any app files
 will be recompiled automatically when you make changes to them (as long as `pnpm dev` is still running).
+
+## Running tests
+
+The tests use [Playwright][playwright]. The UI tests drive a production build
+of the app in Chromium, while the rest of the tests exercise the models and
+server modules directly in Node. Before running the tests for the first time,
+install the (headless) browser:
+
+```bash
+pnpm exec playwright install --only-shell chromium
+```
+
+Then run the tests:
+
+```bash
+pnpm test
+```
+
+Note that the tests build the app and start their own server on port 8080, so
+make sure no other server (e.g. `pnpm dev`) is running on that port.
+
+To also write a code coverage report to `coverage/`, run this instead:
+
+```bash
+pnpm coverage
+```
+
+Coverage is measured for both the code that runs in the browser and the code
+that runs in Node, then merged into a single report. Files that no test loads
+are included at 0% coverage. Note that code which only runs inside the
+server started for the UI tests (e.g. the online multiplayer handlers in
+`server/index.js`) is not measured.
+
+[playwright]: https://playwright.dev/

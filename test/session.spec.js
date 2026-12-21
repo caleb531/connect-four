@@ -1,5 +1,5 @@
 import sinon from 'sinon';
-import { test, expect } from '@playwright/test';
+import { test, expect } from './fixtures.js';
 import Emitter from 'tiny-emitter';
 import Session from '../scripts/models/session.js';
 import io from 'socket.io-client';
@@ -15,7 +15,7 @@ test.describe('session', async () => {
     connect.returns(socket);
   });
 
-  test.beforeEach(async ({ page }) => {
+  test.beforeEach(async () => {
     session = new Session({
       url: 'http://localhost:8080',
       roomCode: 'ABCD'

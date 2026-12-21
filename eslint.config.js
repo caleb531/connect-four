@@ -36,6 +36,7 @@ export default [
       'build',
       'dist',
       'coverage',
+      'test-results',
       '.vercel',
       '.env',
       '.env.*',

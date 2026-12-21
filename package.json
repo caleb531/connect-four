@@ -14,7 +14,8 @@
     "preview": "NODE_ENV=production DISABLE_SSL=1 node server/index.js",
     "lint": "prettier --check . && eslint .",
     "format": "prettier --write .",
-    "test": "playwright test"
+    "test": "playwright test",
+    "coverage": "COVERAGE=true playwright test"
   },
   "repository": {
     "type": "git",
@@ -58,6 +59,7 @@
     "eslint": "^10.15.0",
     "eslint-config-prettier": "^10.1.8",
     "globals": "^17.14.0",
+    "monocart-reporter": "^2.15.2",
     "prettier": "^3.10.1",
     "sass-embedded": "^1.108.2",
     "sinon": "^22.1.0",

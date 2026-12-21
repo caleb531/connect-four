@@ -1,4 +1,4 @@
-import { test, expect } from '@playwright/test';
+import { test, expect } from '../fixtures.js';
 import Grid from '../../server/grid.js';
 
 test.describe('server grid', async () => {
